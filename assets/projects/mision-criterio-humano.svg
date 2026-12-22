@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="p-mision-criterio-humano">
+  <title id="p-mision-criterio-humano">Misión Criterio Humano — Juego web de 6 estaciones sobre agentes e IA</title>
+  <defs>
+    <linearGradient id="bg-mision-criterio-humano" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091120"/>
+      <stop offset="100%" stop-color="#111E33"/>
+    </linearGradient>
+    <linearGradient id="ac-mision-criterio-humano" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="gl-mision-criterio-humano" cx="82%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pt-mision-criterio-humano" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1C2E4A"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#bg-mision-criterio-humano)" stroke="#243754" stroke-width="1.5"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#pt-mision-criterio-humano)"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#gl-mision-criterio-humano)"/>
+  <rect x="24" y="1" width="140" height="3" rx="1.5" fill="url(#ac-mision-criterio-humano)"/>
+
+  <!-- Geometric artwork on right -->
+  <g transform="translate(390, 26)">
+    
+        <rect x="0" y="0" width="190" height="186" rx="12" fill="#0A1627" stroke="#1E3552" stroke-width="1"/>
+        <path d="M 32 48 L 92 48 L 92 94 L 154 94 L 154 142 L 72 142" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 4"/>
+        <circle cx="32" cy="48" r="9" fill="#0D273A" stroke="#2DD4BF" stroke-width="2"/>
+        <circle cx="92" cy="48" r="9" fill="#0D273A" stroke="#38BDF8" stroke-width="2"/>
+        <circle cx="92" cy="94" r="9" fill="#0D273A" stroke="#2DD4BF" stroke-width="2"/>
+        <circle cx="154" cy="94" r="9" fill="#0D273A" stroke="#38BDF8" stroke-width="2"/>
+        <circle cx="154" cy="142" r="9" fill="#0D273A" stroke="#2DD4BF" stroke-width="2"/>
+        <polygon points="72,128 84,142 72,156 60,142" fill="#2DD4BF" fill-opacity="0.25" stroke="#2DD4BF" stroke-width="2"/>
+        <text x="16" y="174" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">6 ESTACIONES · HTML ÚNICO</text>
+        
+  </g>
+
+  <!-- Category tag -->
+  <rect x="24" y="26" width="230" height="24" rx="12" fill="#0E2434" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="37" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="0.5">EDUCACIÓN IA · WEB GAME · 2026</text>
+
+  <!-- Title & subtitle -->
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Misión Criterio Humano</text>
+  <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Juego web de 6 estaciones sobre agentes e IA</text>
+
+  <!-- Bottom rule + CTA hint -->
+  <line x1="24" y1="186" x2="366" y2="186" stroke="#1E304C" stroke-width="1"/>
+  <text x="24" y="212" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#2DD4BF">Ver repositorio →</text>
+</svg>

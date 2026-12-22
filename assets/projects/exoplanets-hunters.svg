@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="p-exoplanets-hunters">
+  <title id="p-exoplanets-hunters">Exoplanets Hunters — Detección y análisis de candidatos a exoplanetas</title>
+  <defs>
+    <linearGradient id="bg-exoplanets-hunters" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091120"/>
+      <stop offset="100%" stop-color="#111E33"/>
+    </linearGradient>
+    <linearGradient id="ac-exoplanets-hunters" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="gl-exoplanets-hunters" cx="82%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pt-exoplanets-hunters" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1C2E4A"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#bg-exoplanets-hunters)" stroke="#243754" stroke-width="1.5"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#pt-exoplanets-hunters)"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#gl-exoplanets-hunters)"/>
+  <rect x="24" y="1" width="140" height="3" rx="1.5" fill="url(#ac-exoplanets-hunters)"/>
+
+  <!-- Geometric artwork on right -->
+  <g transform="translate(390, 26)">
+    
+        <rect x="0" y="0" width="190" height="186" rx="12" fill="#0A1627" stroke="#1E3552" stroke-width="1"/>
+        <circle cx="95" cy="62" r="24" fill="#0E2438" stroke="#38BDF8" stroke-width="2"/>
+        <ellipse cx="95" cy="62" rx="48" ry="12" fill="none" stroke="#2DD4BF" stroke-width="1.6" transform="rotate(-18 95 62)"/>
+        <path d="M 18 122 L 62 122 L 74 148 L 114 148 L 126 122 L 172 122" fill="none" stroke="#2DD4BF" stroke-width="2.4"/>
+        <circle cx="94" cy="148" r="4" fill="#38BDF8"/>
+        <text x="16" y="174" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">XGBOOST · STREAMLIT · CSV</text>
+        
+  </g>
+
+  <!-- Category tag -->
+  <rect x="24" y="26" width="189" height="24" rx="12" fill="#0E2434" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="37" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="0.5">MACHINE LEARNING · DATOS</text>
+
+  <!-- Title & subtitle -->
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Exoplanets Hunters</text>
+  <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Detección y análisis de candidatos a exoplanetas</text>
+
+  <!-- Bottom rule + CTA hint -->
+  <line x1="24" y1="186" x2="366" y2="186" stroke="#1E304C" stroke-width="1"/>
+  <text x="24" y="212" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#818CF8">Ver repositorio →</text>
+</svg>

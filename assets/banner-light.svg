@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Aquiles Piña Olvera — QA Automation con IA, Agentes y Divulgación Tech</title>
+  <desc id="bannerDesc">Banner de perfil profesional de Aquiles Piña Olvera, Ciudad de México: QA Automation usando IA en SW sapien, desarrollo de agentes de IA, docencia y divulgación en lenguaje simple.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#ECF6F9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="accentV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="90%" r="38%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#DCE7EF"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#glow2)"/>
+
+  <!-- Top gradient hairline -->
+  <rect x="28" y="1" width="260" height="3" rx="1.5" fill="url(#accent)"/>
+  <!-- Left vertical accent bar -->
+  <rect x="44" y="42" width="5" height="216" rx="2.5" fill="url(#accentV)"/>
+
+  <!-- Status Pill -->
+  <rect x="68" y="42" width="336" height="30" rx="15" fill="#E6F7F5" stroke="#99E2D8" stroke-width="1"/>
+  <circle cx="86" cy="57" r="4.5" fill="#0D9488"/>
+  <text x="100" y="61" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0D9488" letter-spacing="0.6">QA AUTOMATION CON IA · SW SAPIEN · CDMX</text>
+
+  <!-- Main Title -->
+  <text x="68" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#0F172A" letter-spacing="-0.8">Aquiles Piña Olvera</text>
+
+  <!-- Positioning line -->
+  <text x="68" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#334155">QA Automation con IA  ·  Agentes de IA  ·  Docencia y Divulgación Tech</text>
+  <text x="68" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#475569">Software confiable, automatización inteligente y tecnología explicada en lenguaje simple.</text>
+
+  <!-- Three adjectives chips -->
+  <g transform="translate(68, 224)">
+    <rect x="0" y="0" width="96" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="48" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#0D9488">Curioso</text>
+
+    <rect x="108" y="0" width="102" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="159" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#0284C7">Práctico</text>
+
+    <rect x="222" y="0" width="112" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="278" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#334155">Constante</text>
+
+    <rect x="346" y="0" width="176" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="434" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#475569">UPIICSA · IPN</text>
+  </g>
+
+  <!-- Right architectural workflow panel -->
+  <g transform="translate(806, 38)">
+    <rect x="0" y="0" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <!-- Window header dots -->
+    <circle cx="20" cy="20" r="4" fill="#0D9488" opacity="0.85"/>
+    <circle cx="34" cy="20" r="4" fill="#0284C7" opacity="0.85"/>
+    <circle cx="48" cy="20" r="4" fill="#475569" opacity="0.45"/>
+    <text x="68" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#475569" letter-spacing="0.5">WORKFLOW // ENFOQUE</text>
+    <line x1="16" y1="36" x2="336" y2="36" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Vertical connector line -->
+    <line x1="39" y1="68" x2="39" y2="188" stroke="url(#accentV)" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Node 1 -->
+    <rect x="24" y="52" width="30" height="30" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="39" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0D9488">01</text>
+    <text x="68" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Calidad &amp; QA Automation</text>
+    <text x="68" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Playwright · Postman · Testing con IA</text>
+
+    <!-- Node 2 -->
+    <rect x="24" y="106" width="30" height="30" rx="8" fill="#F0FDFA" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="39" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0284C7">02</text>
+    <text x="68" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Agentes de IA &amp; Datos</text>
+    <text x="68" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Python · SQL · PHP/Laravel · Flujos IA</text>
+
+    <!-- Node 3 -->
+    <rect x="24" y="160" width="30" height="30" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="39" y="179" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0D9488">03</text>
+    <text x="68" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Docencia &amp; Comunidades</text>
+    <text x="68" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Ponencias · IA para público no técnico</text>
+  </g>
+</svg>

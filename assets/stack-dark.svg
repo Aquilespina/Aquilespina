@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="234" viewBox="0 0 1200 234" role="img" aria-labelledby="stackTitle">
+  <title id="stackTitle">Stack técnico organizado en cuatro categorías: QA y Automatización, IA y Agentes, Backend y Datos</title>
+  <rect x="1" y="1" width="1198" height="232" rx="16" fill="#0B1324" stroke="#1E2F49" stroke-width="1.2"/>
+  
+  <g transform="translate(16, 14)">
+    <rect x="0" y="0" width="280" height="206" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <text x="16" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF">01</text>
+    <text x="42" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">QA y Automatización</text>
+    <line x1="16" y1="48" x2="264" y2="48" stroke="#1E2F49" stroke-width="1"/>
+    
+    <rect x="16" y="68" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="81" r="3" fill="#2DD4BF"/>
+    <text x="41" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Playwright</text>
+    <rect x="16" y="100" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="113" r="3" fill="#2DD4BF"/>
+    <text x="41" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Postman</text>
+    <rect x="16" y="132" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="145" r="3" fill="#2DD4BF"/>
+    <text x="41" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">QA con IA</text>
+    <rect x="16" y="164" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="177" r="3" fill="#2DD4BF"/>
+    <text x="41" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Pruebas E2E / API</text>
+  </g>
+  <g transform="translate(310, 14)">
+    <rect x="0" y="0" width="280" height="206" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <text x="16" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">02</text>
+    <text x="42" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">IA y Agentes</text>
+    <line x1="16" y1="48" x2="264" y2="48" stroke="#1E2F49" stroke-width="1"/>
+    
+    <rect x="16" y="68" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="81" r="3" fill="#38BDF8"/>
+    <text x="41" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Agentes de IA</text>
+    <rect x="16" y="100" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="113" r="3" fill="#38BDF8"/>
+    <text x="41" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Flujos IA</text>
+    <rect x="16" y="132" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="145" r="3" fill="#38BDF8"/>
+    <text x="41" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Criterio humano</text>
+    <rect x="16" y="164" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="177" r="3" fill="#38BDF8"/>
+    <text x="41" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">TFLite local</text>
+  </g>
+  <g transform="translate(604, 14)">
+    <rect x="0" y="0" width="280" height="206" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <text x="16" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF">03</text>
+    <text x="42" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Backend</text>
+    <line x1="16" y1="48" x2="264" y2="48" stroke="#1E2F49" stroke-width="1"/>
+    
+    <rect x="16" y="68" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="81" r="3" fill="#2DD4BF"/>
+    <text x="41" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">PHP</text>
+    <rect x="16" y="100" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="113" r="3" fill="#2DD4BF"/>
+    <text x="41" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Laravel</text>
+    <rect x="16" y="132" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="145" r="3" fill="#2DD4BF"/>
+    <text x="41" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">APIs REST</text>
+    <rect x="16" y="164" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="177" r="3" fill="#2DD4BF"/>
+    <text x="41" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Git · Linux</text>
+  </g>
+  <g transform="translate(898, 14)">
+    <rect x="0" y="0" width="280" height="206" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <text x="16" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">04</text>
+    <text x="42" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Datos</text>
+    <line x1="16" y1="48" x2="264" y2="48" stroke="#1E2F49" stroke-width="1"/>
+    
+    <rect x="16" y="68" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="81" r="3" fill="#38BDF8"/>
+    <text x="41" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Python</text>
+    <rect x="16" y="100" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="113" r="3" fill="#38BDF8"/>
+    <text x="41" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">SQL</text>
+    <rect x="16" y="132" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="145" r="3" fill="#38BDF8"/>
+    <text x="41" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Análisis de datos</text>
+    <rect x="16" y="164" width="248" height="26" rx="7" fill="#0B1628" stroke="#223654" stroke-width="1"/>
+    <circle cx="29" cy="177" r="3" fill="#38BDF8"/>
+    <text x="41" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Jupyter · Streamlit</text>
+  </g>
+</svg>

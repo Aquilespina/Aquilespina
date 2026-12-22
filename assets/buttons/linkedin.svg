@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="40" viewBox="0 0 216 40" role="img" aria-label="Conectar en LinkedIn  →">
+  <defs>
+    <linearGradient id="btnP" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="214" height="38" rx="10" fill="url(#btnP)"/>
+  <text x="108" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Conectar en LinkedIn  →</text>
+</svg>

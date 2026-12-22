@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="impTitle">
+  <title id="impTitle">Resumen de impacto verificable de Aquiles Piña Olvera</title>
+  <rect x="1" y="1" width="1198" height="138" rx="16" fill="#0B1324" stroke="#1E2F49" stroke-width="1.2"/>
+  
+  <g transform="translate(16, 14)">
+    <rect x="0" y="0" width="280" height="112" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <rect x="16" y="14" width="34" height="3.5" rx="1.75" fill="#2DD4BF"/>
+    <text x="16" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">QA + IA actual</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#2DD4BF">SW sapien (feb 2026 – hoy)</text>
+    <text x="16" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Playwright · Postman · Agentes</text>
+  </g>
+  <g transform="translate(310, 14)">
+    <rect x="0" y="0" width="280" height="112" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <rect x="16" y="14" width="34" height="3.5" rx="1.75" fill="#38BDF8"/>
+    <text x="16" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">100+ defectos</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">Detectados pre-lanzamiento</text>
+    <text x="16" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">QA en Corporativo Emeth</text>
+  </g>
+  <g transform="translate(604, 14)">
+    <rect x="0" y="0" width="280" height="112" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <rect x="16" y="14" width="34" height="3.5" rx="1.75" fill="#2DD4BF"/>
+    <text x="16" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">−40% / +15%</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#2DD4BF">Deserción y calificaciones</text>
+    <text x="16" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Facilitador · Vínculos y Redes</text>
+  </g>
+  <g transform="translate(898, 14)">
+    <rect x="0" y="0" width="280" height="112" rx="12" fill="#101B30" stroke="#1E2F49" stroke-width="1.2"/>
+    <rect x="16" y="14" width="34" height="3.5" rx="1.75" fill="#38BDF8"/>
+    <text x="16" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">4 escenarios</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">Ponencias de alto alcance</text>
+    <text x="16" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Senado · Talent Land · UAM · CDMX</text>
+  </g>
+</svg>

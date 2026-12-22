@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="p-milpa-clara">
+  <title id="p-milpa-clara">Milpa Clara — Calendario agrícola con datos satelitales y LSTM</title>
+  <defs>
+    <linearGradient id="bg-milpa-clara" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091120"/>
+      <stop offset="100%" stop-color="#111E33"/>
+    </linearGradient>
+    <linearGradient id="ac-milpa-clara" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="gl-milpa-clara" cx="82%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pt-milpa-clara" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1C2E4A"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#bg-milpa-clara)" stroke="#243754" stroke-width="1.5"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#pt-milpa-clara)"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#gl-milpa-clara)"/>
+  <rect x="24" y="1" width="140" height="3" rx="1.5" fill="url(#ac-milpa-clara)"/>
+
+  <!-- Geometric artwork on right -->
+  <g transform="translate(390, 26)">
+    
+        <rect x="0" y="0" width="190" height="186" rx="12" fill="#0A1627" stroke="#1E3552" stroke-width="1"/>
+        <path d="M 18 140 Q 60 95, 96 112 T 174 72" fill="none" stroke="#2DD4BF" stroke-width="2.5"/>
+        <path d="M 18 156 Q 66 122, 102 132 T 174 102" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 4"/>
+        <circle cx="96" cy="112" r="5" fill="#2DD4BF"/>
+        <circle cx="148" cy="83" r="5" fill="#38BDF8"/>
+        <ellipse cx="95" cy="54" rx="58" ry="18" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" transform="rotate(-14 95 54)"/>
+        <circle cx="144" cy="40" r="6" fill="#2DD4BF"/>
+        <text x="16" y="174" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">NDVI · LSTM · AMEALCO</text>
+        
+  </g>
+
+  <!-- Category tag -->
+  <rect x="24" y="26" width="230" height="24" rx="12" fill="#0E2434" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="37" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2DD4BF" letter-spacing="0.5">IA APLICADA · SATELITAL · 2026</text>
+
+  <!-- Title & subtitle -->
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Milpa Clara</text>
+  <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Calendario agrícola con datos satelitales y LSTM</text>
+
+  <!-- Bottom rule + CTA hint -->
+  <line x1="24" y1="186" x2="366" y2="186" stroke="#1E304C" stroke-width="1"/>
+  <text x="24" y="212" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#38BDF8">Ver repositorio →</text>
+</svg>

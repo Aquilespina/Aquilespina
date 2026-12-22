@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="p-planetary-tourism">
+  <title id="p-planetary-tourism">Planetary Tourism Office — Experiencia interactiva de turismo espacial</title>
+  <defs>
+    <linearGradient id="bg-planetary-tourism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091120"/>
+      <stop offset="100%" stop-color="#111E33"/>
+    </linearGradient>
+    <linearGradient id="ac-planetary-tourism" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="gl-planetary-tourism" cx="82%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pt-planetary-tourism" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1C2E4A"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#bg-planetary-tourism)" stroke="#243754" stroke-width="1.5"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#pt-planetary-tourism)"/>
+  <rect x="1" y="1" width="598" height="238" rx="14" fill="url(#gl-planetary-tourism)"/>
+  <rect x="24" y="1" width="140" height="3" rx="1.5" fill="url(#ac-planetary-tourism)"/>
+
+  <!-- Geometric artwork on right -->
+  <g transform="translate(390, 26)">
+    
+        <rect x="0" y="0" width="190" height="186" rx="12" fill="#0A1627" stroke="#1E3552" stroke-width="1"/>
+        <circle cx="95" cy="90" r="56" fill="none" stroke="#1E3552" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <circle cx="95" cy="90" r="34" fill="none" stroke="#254063" stroke-width="1.2"/>
+        <circle cx="95" cy="90" r="14" fill="#2DD4BF" fill-opacity="0.28" stroke="#2DD4BF" stroke-width="2"/>
+        <circle cx="145" cy="64" r="7" fill="#38BDF8"/>
+        <circle cx="52" cy="124" r="5" fill="#2DD4BF"/>
+        <circle cx="64" cy="46" r="3.5" fill="#94A3B8"/>
+        <text x="16" y="174" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">PYTHON · PYGAME · OPENCV</text>
+        
+  </g>
+
+  <!-- Category tag -->
+  <rect x="24" y="26" width="216" height="24" rx="12" fill="#0E2434" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="37" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2DD4BF" letter-spacing="0.5">INTERACTIVO · HACKATHON 2023</text>
+
+  <!-- Title & subtitle -->
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Planetary Tourism Office</text>
+  <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Experiencia interactiva de turismo espacial</text>
+
+  <!-- Bottom rule + CTA hint -->
+  <line x1="24" y1="186" x2="366" y2="186" stroke="#1E304C" stroke-width="1"/>
+  <text x="24" y="212" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#38BDF8">Ver repositorio →</text>
+</svg>
